@@ -15,7 +15,7 @@ const GetInTouch = () => {
           'div',
           { className: 'contact-form', key: 'form' },
           [
-            React.createElement('h1', { key: 'title' }, 'Get in Touch'),
+            React.createElement('h1', { key: 'title' }, 'Request a Demo'),
             React.createElement(
               'form',
               { onSubmit: (e) => e.preventDefault(), key: 'form-fields' },
@@ -26,32 +26,32 @@ const GetInTouch = () => {
                   [
                     React.createElement('input', {
                       type: 'text',
-                      placeholder: 'First Name',
+                      placeholder: 'Name',
                       required: true,
-                      key: 'fname'
+                      key: 'name'
                     }),
                     React.createElement('input', {
                       type: 'text',
-                      placeholder: 'Last Name',
+                      placeholder: 'Company Name',
                       required: true,
-                      key: 'lname'
+                      key: 'company'
                     })
                   ]
                 ),
                 React.createElement('input', {
                   type: 'email',
-                  placeholder: 'Email Address',
+                  placeholder: 'Work Email',
                   required: true,
                   key: 'email'
                 }),
                 React.createElement('input', {
                   type: 'text',
-                  placeholder: 'Subject Line',
+                  placeholder: 'Role (e.g., Finance Lead)',
                   required: true,
-                  key: 'subject'
+                  key: 'role'
                 }),
                 React.createElement('textarea', {
-                  placeholder: 'Drop Your Message...',
+                  placeholder: 'Tell us about your use case (Demo Request / Inquiry)',
                   required: true,
                   key: 'message'
                 }),
@@ -85,7 +85,7 @@ const GetInTouch = () => {
                     className: 'submit-btn',
                     key: 'submit'
                   },
-                  'Send'
+                  'Request Demo'
                 )
               ]
             )

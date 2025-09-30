@@ -6,6 +6,8 @@ import Hero from "./components/Hero";
 import Moneysense from "./components/Moneysense";
 import Planer from "./components/Planer";
 import Statistics from "./components/Statistics";
+import FeatureHighlights from "./components/FeatureHighlights";
+import WhyKoshpal from "./components/WhyKoshpal";
 import Moneyimg from "./components/Moneyimg";
 import Ios from "./components/Ios";
 import Track from "./components/Track";
@@ -37,9 +39,10 @@ function App() {
     <>
       <Navbar />
       <Hero />
+      <FeatureHighlights />
       <Moneysense />
-      <Planer />
       <Statistics />
+      <WhyKoshpal />
       <Moneyimg />
       <Ios />
       <Track />

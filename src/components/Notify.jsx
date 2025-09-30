@@ -22,18 +22,14 @@ const Notify = () => {
             React.createElement(
               'h1',
               {},
-              'Explore endless possibilities',
-              React.createElement('br'),
-              'with FinanceFlow'
+              'Intelligent Budgeting',
             ),
             React.createElement(
               'p',
               {},
-              'Explore what money clarity feels like with Koshpal',
-              React.createElement('br'),
-              'Manage bills, track shared expenses, and grow smarter with',
-              React.createElement('br'),
-              'tailored insights and advisory tools — built just for you.'
+              'Set custom budgets for teams or projects and get instant notifications when limits are approached or exceeded. ',
+              'Insights like ',
+              '“Your marketing team is on track to save 15% this quarter.”'
             ),
             React.createElement(
               'a',
@@ -42,7 +38,7 @@ const Notify = () => {
               React.createElement(
               'button',
               {},
-              'Get notified'
+              'Request a Demo'
             )
           )
           ]

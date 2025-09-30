@@ -1,9 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { motion, useInView } from 'framer-motion';
+import { motion as Motion, useInView } from 'framer-motion';
 import './Statistics.css';
-import img1 from '../assets/Statistics1.png';
-import img2 from '../assets/Statistics2.png';
-import img3 from '../assets/Statistics3.png';
 
 
 const Statistics = () => {
@@ -23,35 +20,35 @@ const Statistics = () => {
   const rows = [
     {
       key: 'block1',
-      heading: 'We track your money so you don’t have to',
-      subheading: 'Set it and Own it',
+      heading: 'Real-Time Transaction Tracking',
+      subheading: 'See every payment and transfer as it happens',
       paragraph:
-        'Your dashboard updates daily with a completed billable time report. We use AI to match your work to relevant client matters, harmonize multi-tasking activity and generate narrative descriptions.',
+        'Monitor company-wide inflows and outflows instantly with live updates and smart anomaly alerts.',
       linkText: 'Request a demo →',
       imageSrc: 'Statistics1.png',
-      imageAlt: 'Income & Expenses',
+      imageAlt: 'Live transactions',
       reverse: false,
     },
     {
       key: 'block2',
-      heading: 'Track what matters, ignore what doesn’t.',
-      subheading: 'Your money, your rules',
+      heading: 'Smart Budget Allocation',
+      subheading: 'Set budgets, get instant alerts, prevent overspending',
       paragraph:
-        'The more you use Billables AI, the better it works for you. Over time, your dashboard will evolve to help you bill the way you (and your clients) prefer.',
-      linkText: 'Get yours →',
+        'Create budgets per team or project and receive proactive notifications as limits are approached.',
+      linkText: 'Explore features →',
       imageSrc: 'Statistics2.png',
-      imageAlt: 'Billing Block',
+      imageAlt: 'Budgeting',
       reverse: true,
     },
     {
       key: 'block3',
-      heading: 'Koshpal learns your habits and adjusts in real time.',
-      subheading: 'Your personalized money tracker',
+      heading: 'Custom Reports & Analytics',
+      subheading: 'Clear, downloadable reports for accounting',
       paragraph:
-        'With Billables AI, the only person who can see and manage your time reports is you. You can edit or delete any of your billable records before they are exported or shared with others.',
+        'Generate daily, weekly, or monthly reports with visual charts and export options for your finance stack.',
       linkText: 'See it in action →',
       imageSrc: 'Statistics3.png',
-      imageAlt: 'Assign Unbilled Time',
+      imageAlt: 'Reports and analytics',
       reverse: false,
     },
   ];
@@ -87,7 +84,7 @@ const Statistics = () => {
         if (key === 'block3') delay = 0.2;
 
         return (
-          <motion.div
+          <Motion.div
             ref={refs[index]}
             key={key}
             className={
@@ -110,7 +107,7 @@ const Statistics = () => {
             <div className="image">
               <img src={row.imageSrc} alt={row.imageAlt} />
             </div>
-          </motion.div>
+          </Motion.div>
         );
       })}
     </section>

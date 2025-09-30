@@ -1,11 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@600&display=swap");
 
 .smart-finance-section {
   background: linear-gradient(to bottom, #1e2b98, #c6d7fb);
   text-align: center;
   padding: 80px 20px;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   color: white;
 }
 
@@ -17,14 +17,14 @@
   border-radius: 9999px;
   font-size: 14px;
   margin-bottom: 20px;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 .main-heading {
-  font-family: 'Figtree', sans-serif;
+  font-family: "Figtree", sans-serif;
   font-weight: 700;
-  font-size: 65px;
-  line-height: 67px;
+  font-size: 42px;
+  line-height: 1.15;
   letter-spacing: -2px;
   text-align: center;
   display: flex;
@@ -60,7 +60,8 @@
 }
 
 /* Green and Pink smaller cards */
-.green, .pink {
+.green,
+.pink {
   height: 220px;
 }
 
@@ -73,29 +74,28 @@
   background: #ff6b81;
   grid-area: pink;
 }
-.green, .pink, .orange, .blue {
+.green,
+.pink,
+.orange,
+.blue {
   height: auto;
   min-height: 260px;
 }
 
 .box-card h3 {
-  font-family: 'Outfit', sans-serif;
+  font-family: "Outfit", sans-serif;
   font-weight: 600;
-  font-size: 64px;
-  line-height: 24px;
+  font-size: 32px;
+  line-height: 1.2;
   letter-spacing: 0px;
   color: white;
   margin: 0 0 10px;
-  display: flex;
-  align-items: flex-end; /* vertical align bottom */
-  height: 64px; /* make sure it aligns at bottom */
-  margin-bottom: 30px; /* space below h3 */
 }
 
 .green h4,
 .pink h4,
 .orange h4 {
-  font-family: 'Figtree', sans-serif;
+  font-family: "Figtree", sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 38.4px;
@@ -103,8 +103,8 @@
   vertical-align: middle;
   color: black;
 }
-.blue h4{
-  font-family: 'Figtree', sans-serif;
+.blue h4 {
+  font-family: "Figtree", sans-serif;
   font-weight: 700;
   font-size: 36px;
   line-height: 38.4px;
@@ -121,7 +121,7 @@
 .green p,
 .pink p,
 .orange p {
-  font-family: 'Geist', sans-serif;
+  font-family: "Geist", sans-serif;
   font-weight: 500;
   font-size: 16.4px;
   line-height: 24px;
@@ -130,7 +130,7 @@
   color: black;
 }
 .blue p {
-  font-family: 'Geist', sans-serif;
+  font-family: "Geist", sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 24px;
@@ -138,7 +138,6 @@
   vertical-align: middle;
   color: black;
 }
-
 
 /* Orange card with image */
 .orange {
@@ -161,8 +160,7 @@
 
 .planner-text {
   padding: 24px; /* More space around the text inside the box */
-  color: black;
- ; /* Optional subtle background to separate from orange, can remove */
+  color: black; /* Optional subtle background to separate from orange, can remove */
   border-bottom-left-radius: 16px;
   border-bottom-right-radius: 16px;
 }
@@ -197,21 +195,11 @@
   order: 1;
 }
 .blue.vision h3 {
-  display: inline-block;    /* prevent flex and allow normal inline flow */
-  white-space: nowrap;      /* prevent line break */
-  overflow: hidden;         /* hide overflow */
-  text-overflow: ellipsis;  /* add ... if text is too long */
-  height: auto !important;  /* override fixed height */
-  line-height: normal !important; /* override small line-height */
-  margin-bottom: 20px;      /* keep some space below */
-  font-size: 64px;          /* keep same font size */
-  color: white;             /* ensure text color */
+  font-size: 28px;
+  line-height: 1.2;
+  height: auto;
+  white-space: normal;
 }
-
-
-
-
-
 
 /* Strong 3D card hover effect */
 .box-card {
@@ -367,4 +355,3 @@
     max-width: 280px;
   }
 }
-

@@ -31,23 +31,24 @@ function MoneySense() {
 
       {/* Left Content */}
       <div className="left" data-aos="fade-right">
-        <img src="/moneysense1.png" alt="Juggling Finance" className="Juggling" />
+        <img
+          src="/moneysense1.png"
+          alt="Juggling Finance"
+          className="Juggling"
+        />
 
-        <h1 data-aos="fade-up">
-          Where Money
-          <br />
-          Makes <span>Sense</span>
-        </h1>
+        <h1 data-aos="fade-up">Finance at a Glance</h1>
 
         <p data-aos="fade-up" data-aos-delay="100">
-          We redefine personal finance by helping you{" "}
-          <span className="link with-icon">track</span>,{" "}
+          Dashboard showing all transactions, expenses, and budgets in one view.
+          Filter by date, team, or department to quickly find what matters.{" "}
+          {/* <span className="link with-icon">track</span>,{" "}
           <span className="link with-icon">plan</span>, and{" "}
-          <span className="link with-icon">grow</span> their wealth effortlessly
+          <span className="link with-icon">grow</span> their wealth effortlessly */}
         </p>
 
         <a href="#getintouch" data-aos="fade-up" data-aos-delay="200">
-          <button className="notify-btn">Get notified</button>
+          <button className="notify-btn">Request a Demo</button>
         </a>
       </div>
 
